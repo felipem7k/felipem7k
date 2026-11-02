@@ -14,26 +14,7 @@ Construindo sistemas, automações e produtos digitais desde 2021.
 
 ## Sobre
 
-Fundador e mantenedor da **[DK Development](https://github.com/dk-scripts)** — loja e ecossistema de produtos para servidores FiveM, com mais de 2000 licenças vendidas. Toda a operação técnica é minha: desenvolvimento, arquitetura, suporte e infraestrutura.
-
-🔗 Portfólio completo: **[felipems.dev](https://felipems.dev)**
-
-Atualmente focado no desenvolvimento de:
-
-- Sistemas de licenciamento
-- APIs e dashboards
-- Scripts para FiveM
-- Automação de processos
-- Infraestrutura e deploy
-- Ferramentas SaaS
-
-Gosto de construir produtos pensando em:
-
-- Performance
-- Escalabilidade
-- UX
-- Organização
-- Arquitetura limpa
+Fundador e mantenedor da **[DK Development](https://github.com/dk-scripts)**, loja de scripts para servidores FiveM com mais de 2.000 licenças vendidas. Toda a operação técnica é minha: desenvolvimento, arquitetura, suporte e infraestrutura.
 
 ---
 
@@ -63,38 +44,15 @@ Gosto de construir produtos pensando em:
 
 ### DK Development
 
-Loja e ecossistema de scripts para FiveM — agora organizada em **[github.com/dk-scripts](https://github.com/dk-scripts)**.
-
-> +2000 licenças vendidas
-> foco em performance, UX e integração entre sistemas.
-
-### Principais projetos
-
-- Sistema de licenciamento
-- Dashboard de gerenciamento
-- APIs de autenticação
-- Scripts sincronizados
-- Sistemas administrativos
-- Automação de pagamentos
+- **Licenciamento:** emite, valida e revoga licenças em tempo real, com autenticação servidor a servidor e vínculo com o Discord do cliente.
+- **Loja e painel do cliente:** pagamento por PIX e entrega automática em menos de 1 minuto após a confirmação.
+- **Catálogo:** mais de 14 scripts. Animações em dupla, o mais vendido, passa de 250 licenças.
 
 ---
 
 ## Open Source
 
-Os projetos abertos da DK Development ficam na organization: **[github.com/dk-scripts](https://github.com/dk-scripts)**
+Os projetos abertos da DK Development ficam em **[github.com/dk-scripts](https://github.com/dk-scripts)**:
 
-- **dk_snippets** — coleção de utilitários reutilizáveis para projetos FiveM
-- **dk_coords** — ferramenta para coleta de coordenadas e criação de rotas
-
----
-
-## Contato
-
-- Portfólio: [felipems.dev](https://felipems.dev)
-- DK Scripts: [dkscripts.com.br](https://dkscripts.com.br)
-- Docs: [docs.dkscripts.com.br](https://docs.dkscripts.com.br)
-- GitHub: [github.com/felipem7k](https://github.com/felipem7k)
-
----
-
-*building systems, not just scripts.*
+- **dk_snippets:** biblioteca que detecta o framework do servidor (ESX, QBCore, vRP, Creative ou standalone) e unifica banco de dados, notificações e callbacks
+- **dk_coords:** coleta coordenadas e cria rotas, gerando o código pronto para colar no script
