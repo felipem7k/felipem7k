@@ -14,7 +14,7 @@ Construindo sistemas, automações e produtos digitais desde 2021.
 
 ## Sobre
 
-Fundador e mantenedor da **[DK Development](https://github.com/dk-scripts)** — loja e ecossistema de produtos para servidores FiveM, com mais de 1700 licenças vendidas. Toda a operação técnica é minha: desenvolvimento, arquitetura, suporte e infraestrutura.
+Fundador e mantenedor da **[DK Development](https://github.com/dk-scripts)** — loja e ecossistema de produtos para servidores FiveM, com mais de 2000 licenças vendidas. Toda a operação técnica é minha: desenvolvimento, arquitetura, suporte e infraestrutura.
 
 🔗 Portfólio completo: **[felipems.dev](https://felipems.dev)**
 
@@ -65,7 +65,7 @@ Gosto de construir produtos pensando em:
 
 Loja e ecossistema de scripts para FiveM — agora organizada em **[github.com/dk-scripts](https://github.com/dk-scripts)**.
 
-> +1700 licenças vendidas
+> +2000 licenças vendidas
 > foco em performance, UX e integração entre sistemas.
 
 ### Principais projetos
