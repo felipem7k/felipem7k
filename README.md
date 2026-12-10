@@ -5,7 +5,6 @@ Backend Developer • SaaS • FiveM
 Construindo sistemas, automações e produtos digitais desde 2021.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-felipems.dev-2563EB?style=for-the-badge)](https://felipems.dev)
-[![DK Scripts](https://img.shields.io/badge/DK_Scripts-dkscripts.com.br-111111?style=for-the-badge)](https://dkscripts.com.br)
 [![Docs](https://img.shields.io/badge/Docs-online-1f1f1f?style=for-the-badge)](https://docs.dkscripts.com.br)
 [![Discord](https://img.shields.io/badge/Discord-community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/NJjUn8Ad3P)
 [![GitHub](https://img.shields.io/badge/GitHub-felipem7k-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/felipem7k)
@@ -14,7 +13,7 @@ Construindo sistemas, automações e produtos digitais desde 2021.
 
 ## Sobre
 
-Fundador e mantenedor da **[DK Development](https://github.com/dk-scripts)**, loja de scripts para servidores FiveM com mais de 2.000 licenças vendidas. Toda a operação técnica é minha: desenvolvimento, arquitetura, suporte e infraestrutura.
+Fui fundador e mantenedor da **[DK Development](https://github.com/dk-scripts)** até 2026, uma loja de scripts para servidores FiveM que passou de 2.000 licenças vendidas. Toda a operação técnica foi minha: desenvolvimento, arquitetura, suporte e infraestrutura.
 
 ---
 
@@ -42,17 +41,19 @@ Fundador e mantenedor da **[DK Development](https://github.com/dk-scripts)**, lo
 
 ## Projetos
 
-### DK Development
+### DK Development (até 2026)
 
-- **Licenciamento:** emite, valida e revoga licenças em tempo real, com autenticação servidor a servidor e vínculo com o Discord do cliente.
-- **Loja e painel do cliente:** pagamento por PIX e entrega automática em menos de 1 minuto após a confirmação.
-- **Catálogo:** mais de 14 scripts. Animações em dupla, o mais vendido, passa de 250 licenças.
+O que construí por lá:
+
+- **Licenciamento:** sistema que emitia, validava e revogava licenças em tempo real, com autenticação servidor a servidor e vínculo com o Discord do cliente.
+- **Loja e painel do cliente:** pagamento por PIX com entrega automática em menos de 1 minuto após a confirmação.
+- **Catálogo:** mais de 14 scripts publicados. Animações em dupla, o mais vendido, passou de 250 licenças.
 
 ---
 
 ## Open Source
 
-Os projetos abertos da DK Development ficam em **[github.com/dk-scripts](https://github.com/dk-scripts)**:
+Os projetos abertos que publiquei pela DK Development continuam em **[github.com/dk-scripts](https://github.com/dk-scripts)**:
 
 - **dk_snippets:** biblioteca que detecta o framework do servidor (ESX, QBCore, vRP, Creative ou standalone) e unifica banco de dados, notificações e callbacks
 - **dk_coords:** coleta coordenadas e cria rotas, gerando o código pronto para colar no script
